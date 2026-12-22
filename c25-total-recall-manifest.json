@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/versed_ai",
+  "stack": [
+    ".go(75)",
+    ".py(29)",
+    ".js(26)",
+    ".css(22)"
+  ],
+  "what_it_does": "The vision and overall objective Of Kre8Tive Konceptz \u2018 ie, KRe8TiVE  is to create the world first ai-metaverse by learning and creating a complete repository of ai apis located on the entire internet linking all open source api codes together to create the the most sophisticated intelligent ai website in the world.",
+  "file_count": 271,
+  "gh_pages_url": "https://faceprintpay.github.io/versed_ai/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/VeRseD_Ai/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/VeRseD_Ai/contributing.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/VeRseD_Ai/implementation.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/VeRseD_Ai/reports/dashboard.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/VeRseD_Ai/summary/latest_summary.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/Versed_Ai/.github/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/Versed_Ai/.github/ISSUE_TEMPLATE/bug_report.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/Versed_Ai/.github/ISSUE_TEMPLATE/custom.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/Versed_Ai/.github/ISSUE_TEMPLATE/feature_request.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/VeRseD_Ai/README.md"
+  ],
+  "synced_at": "2026-12-21T21:26:05.131339"
+}
