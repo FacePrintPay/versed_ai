@@ -1,4 +1,56 @@
-
-<!-- saved from url=(0120)https://td.doubleclick.net/td/ga/rul?tid=G-9JGGYFWTKQ&gacid=990472240.1693848923&gtm=45je38u0&aip=1&fledge=1&z=896004288 -->
-<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body></body></html>
-<img src="https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=rul.html" style="display:none">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rul | Constellation25</title>
+<style>
+  :root { --bg:#05070d; --card:rgba(255,255,255,.05); --bd:rgba(255,255,255,.12); --tx:#e5e7eb; --mut:#94a3b8; --acc:#6366f1; --ok:#22c55e; --bad:#ef4444; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:Inter,system-ui,sans-serif; background:radial-gradient(circle at top,#111834,var(--bg) 60%); color:var(--tx); min-height:100vh; padding:2rem 1.25rem; }
+  .wrap { max-width:920px; margin:0 auto; }
+  .glass { background:var(--card); border:1px solid var(--bd); border-radius:16px; padding:1.5rem; backdrop-filter:blur(18px); margin-bottom:1rem; }
+  h1 { font-size:1.75rem; margin-bottom:.35rem; }
+  p { color:var(--mut); line-height:1.5; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:.75rem; margin-top:1rem; }
+  .svc { display:flex; justify-content:space-between; align-items:center; padding:.75rem 1rem; border-radius:12px; background:rgba(0,0,0,.35); border:1px solid var(--bd); font-size:.9rem; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--mut); }
+  .dot.ok { background:var(--ok); } .dot.bad { background:var(--bad); }
+  a.btn { display:inline-block; margin:.5rem .5rem 0 0; padding:.6rem 1rem; border-radius:10px; background:var(--acc); color:#fff; text-decoration:none; font-size:.88rem; }
+  a.btn.sec { background:rgba(255,255,255,.08); border:1px solid var(--bd); }
+  code { font-size:.82rem; color:#a5b4fc; }
+</style>
+</head>
+<body><div class="wrap">
+  <div class="glass">
+    <h1>Rul</h1>
+    <p>Part of the <strong>Constellation25 / AIOS</strong> workspace. Path: <code>~/github_sync/FacePrintPay/versed_ai/rul.html</code></p>
+    <div>
+      <a class="btn" href="http://127.0.0.1:8000/">VideoCourts</a>
+      <a class="btn sec" href="http://127.0.0.1:8001/">FacePrintPay</a>
+      <a class="btn sec" href="http://127.0.0.1:8002/api/health">c25-agent API</a>
+      <a class="btn sec" href="http://127.0.0.1:8099/health">RAG Hub</a>
+    </div>
+  </div>
+  <div class="glass">
+    <strong>Live Local Services</strong>
+    <div class="grid" id="svcs"></div>
+  </div>
+</div>
+<script>
+const targets = [
+  ["rag-hub", "http://127.0.0.1:8099/health"],
+  ["VideoCourts", "http://127.0.0.1:8000/api/health"],
+  ["FacePrintPay", "http://127.0.0.1:8001/"],
+  ["c25-agent", "http://127.0.0.1:8002/api/health"]
+];
+const box = document.getElementById("svcs");
+targets.forEach(([name, url]) => {
+  const el = document.createElement("div");
+  el.className = "svc";
+  el.innerHTML = `<span>${name}</span><span class="dot" id="d-${name}"></span>`;
+  box.appendChild(el);
+  fetch(url, { mode: "no-cors" })
+    .then(() => document.getElementById("d-"+name).classList.add("ok"))
+    .catch(() => document.getElementById("d-"+name).classList.add("bad"));
+});
+</script></body></html>
